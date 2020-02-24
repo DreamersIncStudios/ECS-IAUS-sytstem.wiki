@@ -3,4 +3,4 @@ The goal of this project is to a designer focus Utility AI system using Unity's 
 * https://www.gdcvault.com/play/1018040/Architecture-Tricks-Managing-Behaviors-in
 
 # Designer Focused?
-What do we mean when we say designer focused? In the case of this project, it means having a closed black box system system that can be used by a Game Designer without them having knowledge of how the system works.
+What do we mean when we say designer focused? In the case of this project, it means having a closed black box system system that can be used by a Game Designer without them having knowledge of how the system works. The programmer writes the state action based on request from the designer. The request includes the actions they want enacted and inputs that would trigger the action. The designer is able to edit the variable used to evaluate the response score. 
